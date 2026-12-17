@@ -13,6 +13,8 @@
 
 ### 🧑‍💻 About me
 
+Hi! I'm Meet, a student from India who loves problem solving. Here's a quick intro, written the way I think: in C++ 👇
+
 ```cpp
 struct Meet {
     string location   = "India 🇮🇳";
@@ -72,11 +74,14 @@ struct Meet {
 <p align="center"><img src="https://readme-jokes.vercel.app/api?theme=tokyonight" /></p>
 </details>
 
-### 🤝 Connect
+### 🤝 Let's connect
+
+<p align="center">Want to talk DSA, extensions or collab? Connect with me on LinkedIn 👇</p>
 
 <p align="center">
   <a href="https://leetcode.com/u/meetdgaf/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="https://codeforces.com/profile/thakormeet2803"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/meet-thakor-7ab456274/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
