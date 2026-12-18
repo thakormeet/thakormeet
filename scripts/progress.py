@@ -53,6 +53,7 @@ def load():
 
 
 def save(rows):
+    os.makedirs("progress", exist_ok=True)
     with open(DATA, "w", newline="") as f:
         w = csv.DictWriter(f, FIELDS)
         w.writeheader()
