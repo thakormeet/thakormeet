@@ -34,6 +34,13 @@ struct Meet {
   <a href="https://codeforces.com/profile/thakormeet2803"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=thakormeet2803&theme=tokyonight" /></a>
 </p>
 
+### 📈 My growth since day 1
+
+<p align="center">
+  <img src="progress/growth.svg" alt="GitHub, LeetCode and Codeforces progress since 18 Dec 2026" width="100%" />
+</p>
+<p align="center"><i>Started from 0 on 18 Dec 2026. This chart updates itself every night.</i></p>
+
 ### 🛠️ Tech stack
 
 <p align="center">
