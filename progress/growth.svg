@@ -19,5 +19,5 @@
 <circle cx="425.0" cy="288.2" r="5" fill="#58a6ff" stroke="#1a1b27" stroke-width="2"/>
 <circle cx="425.0" cy="179.2" r="5" fill="#ffa116" stroke="#1a1b27" stroke-width="2"/>
 <circle cx="425.0" cy="310.0" r="5" fill="#e05d5d" stroke="#1a1b27" stroke-width="2"/>
-<text x="425.0" y="187.0" fill="#9aa5ce" font-size="14" text-anchor="middle">Day 1. The line starts here and goes up from tomorrow 🚀</text>
+<text x="72" y="116" fill="#9aa5ce" font-size="14">Day 1. The line starts here and goes up from tomorrow 🚀</text>
 </svg>

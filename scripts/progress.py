@@ -107,7 +107,7 @@ def draw(rows):
             o.append(f'<polyline points="{pts}" fill="none" stroke="{c}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>')
         o.append(f'<circle cx="{x(n - 1):.1f}" cy="{y(rows[-1][k]):.1f}" r="5" fill="{c}" stroke="#1a1b27" stroke-width="2"/>')
     if n == 1:
-        o.append(f'<text x="{L + pw / 2}" y="{T + ph / 2 - 14}" fill="#9aa5ce" font-size="14" text-anchor="middle">Day 1. The line starts here and goes up from tomorrow 🚀</text>')
+        o.append(f'<text x="{L + 12}" y="{T + 24}" fill="#9aa5ce" font-size="14">Day 1. The line starts here and goes up from tomorrow 🚀</text>')
     o.append("</svg>")
     with open(SVG, "w", encoding="utf-8") as f:
         f.write("\n".join(o))
