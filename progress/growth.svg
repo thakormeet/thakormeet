@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360" font-family="Segoe UI,Helvetica,Arial,sans-serif">
 <rect width="820" height="360" rx="12" fill="#1a1b27"/>
-<text x="60" y="34" fill="#c0caf5" font-size="20" font-weight="700">📈 Meet's grind tracker</text>
-<text x="60" y="56" fill="#9aa5ce" font-size="13">Locked in since 18 Dec 2026 · day 11 · updates daily</text>
+<text x="60" y="34" fill="#c0caf5" font-size="20" font-weight="700">🚀 The Climb</text>
+<text x="60" y="56" fill="#9aa5ce" font-size="13">Started from 0 on 18 Dec 2026 · day 11 · updates itself</text>
 <rect x="60" y="68" width="12" height="12" rx="3" fill="#58a6ff"/><text x="78" y="79" fill="#c0caf5" font-size="13">GitHub contributions: 15</text>
 <rect x="277.6" y="68" width="12" height="12" rx="3" fill="#ffa116"/><text x="295.6" y="79" fill="#c0caf5" font-size="13">LeetCode solved: 15</text>
 <rect x="458.20000000000005" y="68" width="12" height="12" rx="3" fill="#e05d5d"/><text x="476.20000000000005" y="79" fill="#c0caf5" font-size="13">Codeforces solved: 10</text>

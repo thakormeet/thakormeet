@@ -1,4 +1,5 @@
-"""Record daily GitHub / LeetCode / Codeforces progress and draw progress/growth.svg.
+"""Record daily GitHub / LeetCode / Codeforces progress, draw progress/growth.svg,
+and write the latest solved problems into README.md.
 
 Runs in GitHub Actions once a day. Standard library only.
 """
@@ -45,6 +46,50 @@ def codeforces_solved():
     return len({(s["problem"].get("contestId"), s["problem"]["index"]) for s in r["result"] if s.get("verdict") == "OK"})
 
 
+def latest_leetcode():
+    q = "query($u:String!){recentAcSubmissionList(username:$u,limit:1){title titleSlug timestamp}}"
+    body = json.dumps({"query": q, "variables": {"u": LC_USER}}).encode()
+    r = http("https://leetcode.com/graphql", body, {"Content-Type": "application/json", "Referer": "https://leetcode.com/"})
+    s = r["data"]["recentAcSubmissionList"][0]
+    return s["title"], f"https://leetcode.com/problems/{s['titleSlug']}/", int(s["timestamp"])
+
+
+def latest_codeforces():
+    r = http(f"https://codeforces.com/api/user.status?handle={CF_USER}&from=1&count=50")
+    s = next(x for x in r["result"] if x.get("verdict") == "OK")
+    p = s["problem"]
+    cid = p.get("contestId")
+    url = f"https://codeforces.com/problemset/problem/{cid}/{p['index']}" if cid else f"https://codeforces.com/profile/{CF_USER}"
+    title = f"{p['index']}. {p['name']}" + (f" ({p['rating']})" if p.get("rating") else "")
+    return title, url, s["creationTimeSeconds"]
+
+
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+MARK_BEGIN, MARK_END = "<!-- BEGIN LATEST SOLVE -->", "<!-- END LATEST SOLVE -->"
+
+
+def update_latest_solve():
+    parts = []
+    for site, fn in (("LeetCode", latest_leetcode), ("Codeforces", latest_codeforces)):
+        try:
+            title, url, ts = fn()
+            when = dt.datetime.fromtimestamp(ts, IST).strftime("%d %b")
+            parts.append(f"<b>{site}</b>: <a href=\"{url}\">{escape(title)}</a> <sub>({when})</sub>")
+        except Exception as e:
+            print(f"latest {site} failed: {e}", file=sys.stderr)
+    if not parts:
+        return
+    line = "<p align=\"center\">🧩 <b>Latest solve</b> → " + " &nbsp;·&nbsp; ".join(parts) + "</p>"
+    with open("README.md", encoding="utf-8") as f:
+        readme = f.read()
+    if MARK_BEGIN not in readme:
+        return
+    a = readme.index(MARK_BEGIN) + len(MARK_BEGIN)
+    b = readme.index(MARK_END)
+    with open("README.md", "w", encoding="utf-8") as f:
+        f.write(readme[:a] + "\n" + line + "\n" + readme[b:])
+
+
 def load():
     if not os.path.exists(DATA):
         return []
@@ -85,8 +130,8 @@ def draw(rows):
     days = (dt.date.fromisoformat(rows[-1]["date"]) - dt.date.fromisoformat(START)).days + 1
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Segoe UI,Helvetica,Arial,sans-serif">',
          f'<rect width="{W}" height="{H}" rx="12" fill="#1a1b27"/>',
-         f'<text x="{L}" y="34" fill="#c0caf5" font-size="20" font-weight="700">📈 Meet\'s grind tracker</text>',
-         f'<text x="{L}" y="56" fill="#9aa5ce" font-size="13">Locked in since {fmt(START)} · day {days} · updates daily</text>']
+         f'<text x="{L}" y="34" fill="#c0caf5" font-size="20" font-weight="700">🚀 The Climb</text>',
+         f'<text x="{L}" y="56" fill="#9aa5ce" font-size="13">Started from 0 on {fmt(START)} · day {days} · updates itself</text>']
     lx = L
     for k, label, c in series:
         txt = f"{label}: {rows[-1][k]}"
@@ -127,6 +172,7 @@ def main():
     rows = [r for r in rows if r["date"] != today] + [row]
     save(rows)
     draw(rows)
+    update_latest_solve()
     print(row)
 
 

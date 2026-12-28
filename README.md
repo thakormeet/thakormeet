@@ -4,77 +4,91 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Meet;DSA+%7C+LeetCode+%7C+Codeforces;Grinding+one+problem+at+a+time+%F0%9F%9A%80" alt="Typing intro" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header&text=Code.%20Solve.&fontColor=ffffff&fontSize=36" width="100%"/>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=thakormeet&color=36BCF7&style=for-the-badge&label=Profile+views" />
   <a href="https://github.com/thakormeet?tab=followers"><img src="https://img.shields.io/github/followers/thakormeet?style=for-the-badge&color=36BCF7&label=Followers" /></a>
 </p>
 
-### 🧑‍💻 About me
+### 👋 About me
 
-Hi! I'm Meet, a student from India who loves problem solving. Here's a quick intro, written the way I think: in C++ 👇
+- 🇮🇳 Student from India who enjoys breaking hard problems into small, simple steps
+- 🧠 Practising **DSA in C++** every day
+- 🏁 Climbing my **LeetCode** and **Codeforces** ratings, one contest at a time
+- 📈 Started tracking my progress from zero on **18 Dec 2026**, and the chart below keeps the receipts
+- 🤝 Always happy to find a DSA study buddy or a contest partner
 
-```cpp
-struct Meet {
-    string location   = "India 🇮🇳";
-    vector<string> now = {"Mastering DSA", "Climbing LeetCode & Codeforces ratings"};
-    vector<string> building = {"Focus / site-blocker Chrome extension", "iOS focus app"};
-    string goal       = "Ship useful tools, earn first income from code";
-    string funFact    = "I debug better after a good night's sleep 😴";
-};
-```
+<!-- BEGIN LATEST SOLVE -->
+<p align="center">🧩 <b>Latest solve</b> → updating soon…</p>
+<!-- END LATEST SOLVE -->
 
-### 🏆 Competitive programming
-
-<p align="center">
-  <a href="https://leetcode.com/u/meetdgaf/"><img src="https://leetcard.jacoblin.cool/meetdgaf?theme=dark&font=Fira%20Code&ext=heatmap" /></a>
-</p>
-<p align="center">
-  <a href="https://codeforces.com/profile/thakormeet2803"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=thakormeet2803&theme=tokyonight" /></a>
-</p>
-
-### 📈 My growth since day 1
+### 🚀 The Climb
 
 <p align="center">
   <img src="progress/growth.svg" alt="GitHub, LeetCode and Codeforces progress since 18 Dec 2026" width="100%" />
 </p>
-<p align="center"><i>Started from 0 on 18 Dec 2026. This chart updates itself every night.</i></p>
 
-### 🛠️ Tech stack
+### 🐱 My GitHub pet
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,css,react,swift,git,github,vscode,linux&perline=6" />
-</p>
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="190" src="https://streak-stats.demolab.com?user=thakormeet&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thakormeet&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=thakormeet&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
-</p>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thakormeet&theme=tokyo-night&hide_border=true" width="100%" />
-
-### 🐍 Watch the snake eat my contributions
+<p align="center"><i>Happy when I'm on a streak, sad when I skip days. Don't let the cat down.</i></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thakormeet/thakormeet/output/github-snake-dark.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/thakormeet/thakormeet/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thakormeet/thakormeet/main/dist/pet.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thakormeet/thakormeet/main/dist/pet-light.svg">
+  <img alt="my github pet" src="https://raw.githubusercontent.com/thakormeet/thakormeet/main/dist/pet.svg" width="100%">
 </picture>
 
+### 🏙️ Contribution city
+
+<p align="center"><i>Every day I commit, a building goes up.</i></p>
+
+<p align="center">
+  <img alt="isometric contribution city" src="https://raw.githubusercontent.com/thakormeet/thakormeet/main/dist/isocat.svg" width="100%">
+</p>
+
+### 🌳 Git Bonsai
+
+<p align="center"><i>A tree grown from my GitHub history. It gets fuller the more I code.</i></p>
+
+<p align="center">
+  <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
+</p>
+
+### ♟️ Play chess with me
+
 <details>
-<summary><b>😂 Joke of the visit</b></summary>
-<p align="center"><img src="https://readme-jokes.vercel.app/api?theme=tokyonight" /></p>
+<summary><b>Open the board. Anyone can make the next move!</b></summary>
+
+It's your turn to play! Move a <!-- BEGIN TURN -->?<!-- END TURN --> piece.
+
+<!-- BEGIN CHESS BOARD -->
+(Here goes the chess board)
+<!-- END CHESS BOARD -->
+
+**Choose your move from the table.** Click a link, then press "Submit new issue". The board updates in about a minute.
+<!-- BEGIN MOVES LIST -->
+(Here goes the list of legal moves)
+<!-- END MOVES LIST -->
+
+<details>
+  <summary>Last 5 moves in this game</summary>
+<!-- BEGIN LAST MOVES -->
+(Here goes the list of the last 5 moves)
+<!-- END LAST MOVES -->
+</details>
+
+<details>
+  <summary>Top 10 players</summary>
+<!-- BEGIN TOP MOVES -->
+(Here goes the top 10 most moves)
+<!-- END TOP MOVES -->
+</details>
+
+<sub>Chess bot by <a href="https://github.com/marcizhu/readme-chess">marcizhu/readme-chess</a>.</sub>
 </details>
 
 ### 🤝 Let's connect
 
-<p align="center">Want to talk DSA, extensions or collab? Connect with me on LinkedIn 👇</p>
+<p align="center">Want to talk DSA or team up for a contest? Connect with me on LinkedIn 👇</p>
 
 <p align="center">
   <a href="https://leetcode.com/u/meetdgaf/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
