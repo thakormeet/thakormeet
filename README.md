@@ -18,7 +18,7 @@
 - 🤝 Always happy to find a DSA study buddy or a contest partner
 
 <!-- BEGIN LATEST SOLVE -->
-<p align="center">🧩 <b>Latest solve</b> → <b>LeetCode</b>: <a href="https://leetcode.com/problems/squares-of-a-sorted-array/">Squares of a Sorted Array</a> <sub>(27 Dec)</sub> &nbsp;·&nbsp; <b>Codeforces</b>: <a href="https://codeforces.com/problemset/problem/2300/B">B. Fish Love Bottle</a> <sub>(27 Dec)</sub></p>
+<p align="center">🧩 <b>Latest solve</b> → <b>LeetCode</b>: <a href="https://leetcode.com/problems/3sum/">3Sum</a> <sub>(28 Dec)</sub> &nbsp;·&nbsp; <b>Codeforces</b>: <a href="https://codeforces.com/problemset/problem/1901/A">A. Line Trip (800)</a> <sub>(28 Dec)</sub></p>
 <!-- END LATEST SOLVE -->
 
 ### 🚀 The Climb
