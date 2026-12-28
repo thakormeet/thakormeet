@@ -11,8 +11,8 @@
 
 ### 👋 About me
 
-- 🇮🇳 Student from India who enjoys breaking hard problems into small, simple steps
-- 🧠 Practising **DSA in C++** every day
+- 🇮🇳 Student from DAU Gandhinagar, India who enjoys breaking hard problems into small, simple steps
+- 🧠 Practising **DSA in Python** every day
 - 🏁 Climbing my **LeetCode** and **Codeforces** ratings, one contest at a time
 - 📈 Started tracking my progress from zero on **18 Dec 2026**, and the chart below keeps the receipts
 - 🤝 Always happy to find a DSA study buddy or a contest partner
