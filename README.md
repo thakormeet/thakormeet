@@ -18,7 +18,7 @@
 - 🤝 Always happy to find a DSA study buddy or a contest partner
 
 <!-- BEGIN LATEST SOLVE -->
-<p align="center">🧩 <b>Latest solve</b> → <b>LeetCode</b>: <a href="https://leetcode.com/problems/3sum-closest/">3Sum Closest</a> <sub>(29 Dec)</sub> &nbsp;·&nbsp; <b>Codeforces</b>: <a href="https://codeforces.com/problemset/problem/1900/A">A. Cover in Water (800)</a> <sub>(30 Dec)</sub></p>
+<p align="center">🧩 <b>Latest solve</b> → <b>LeetCode</b>: <a href="https://leetcode.com/problems/concatenation-of-array/">Concatenation of Array</a> <sub>(30 Dec)</sub> &nbsp;·&nbsp; <b>Codeforces</b>: <a href="https://codeforces.com/problemset/problem/1899/A">A. Game with Integers (800)</a> <sub>(30 Dec)</sub></p>
 <!-- END LATEST SOLVE -->
 
 ### 🚀 The Climb
