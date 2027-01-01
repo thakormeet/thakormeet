@@ -18,7 +18,7 @@
 - 🤝 Always happy to find a DSA study buddy or a contest partner
 
 <!-- BEGIN LATEST SOLVE -->
-<p align="center">🧩 <b>Latest solve</b> → <b>LeetCode</b>: <a href="https://leetcode.com/problems/two-sum/">Two Sum</a> <sub>(31 Dec)</sub> &nbsp;·&nbsp; <b>Codeforces</b>: <a href="https://codeforces.com/problemset/problem/1878/A">A. How Much Does Daytona Cost? (800)</a> <sub>(31 Dec)</sub></p>
+<p align="center">🧩 <b>Latest solve</b> → <b>LeetCode</b>: <a href="https://leetcode.com/problems/move-zeroes/">Move Zeroes</a> <sub>(01 Jan)</sub> &nbsp;·&nbsp; <b>Codeforces</b>: <a href="https://codeforces.com/problemset/problem/1877/A">A. Goals of Victory (800)</a> <sub>(01 Jan)</sub></p>
 <!-- END LATEST SOLVE -->
 
 ### 🚀 The Climb
